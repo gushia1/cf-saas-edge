@@ -1,0 +1,12 @@
+name = "cf-saas-edge"
+main = "_worker.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "CFWUYA"
+database_name = "cfwuya"
+database_id = "4b268395-55a0-4e52-948e-cc93051b1832"
+
+[triggers]
+crons = ["0 */12 * * *"]
