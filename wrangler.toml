@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "CFWUYA"
 database_name = "cfwuya"
-database_id = "4b268395-55a0-4e52-948e-cc93051b1832"
+database_id = "a642652f-3fef-402f-b271-4f13a929e867"
 
 [triggers]
 crons = ["0 */12 * * *"]
